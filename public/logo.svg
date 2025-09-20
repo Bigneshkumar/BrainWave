@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
+  <defs>
+    <!-- Gradient for the brain waves -->
+    <linearGradient id="brainGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Simplified brain wave design -->
+  <g transform="translate(20, 15)">
+    <!-- Bottom wave -->
+    <path d="M0 45 Q15 35, 30 45 Q45 55, 60 45 Q75 35, 90 45 Q105 55, 120 45 Q135 35, 150 45" 
+          fill="url(#brainGradient)" 
+          opacity="0.8"/>
+    
+    <!-- Middle wave -->
+    <path d="M0 35 Q15 25, 30 35 Q45 45, 60 35 Q75 25, 90 35 Q105 45, 120 35 Q135 25, 150 35" 
+          fill="url(#brainGradient)" 
+          opacity="0.9"/>
+    
+    <!-- Top wave -->
+    <path d="M0 25 Q15 15, 30 25 Q45 35, 60 25 Q75 15, 90 25 Q105 35, 120 25 Q135 15, 150 25" 
+          fill="url(#brainGradient)" 
+          opacity="1"/>
+    
+    <!-- Brain stem -->
+    <ellipse cx="75" cy="50" rx="8" ry="12" 
+             fill="url(#brainGradient)" 
+             opacity="0.8"/>
+  </g>
+  
+  <!-- Text "BRAIN WAVE" -->
+  <text x="100" y="70" 
+        font-family="Arial, sans-serif" 
+        font-size="10" 
+        font-weight="bold" 
+        text-anchor="middle" 
+        fill="#374151">
+    BRAIN WAVE
+  </text>
+</svg>

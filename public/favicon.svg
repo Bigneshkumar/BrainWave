@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <!-- Gradient for the brain waves -->
+    <linearGradient id="brainGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1e3a8a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Simplified brain wave design -->
+  <g transform="translate(10, 10)">
+    <!-- Bottom wave -->
+    <path d="M0 60 Q20 50, 40 60 Q60 70, 80 60 Q100 50, 80 60" 
+          fill="url(#brainGradient)" 
+          opacity="0.8"/>
+    
+    <!-- Middle wave -->
+    <path d="M0 50 Q20 40, 40 50 Q60 60, 80 50 Q100 40, 80 50" 
+          fill="url(#brainGradient)" 
+          opacity="0.9"/>
+    
+    <!-- Top wave -->
+    <path d="M0 40 Q20 30, 40 40 Q60 50, 80 40 Q100 30, 80 40" 
+          fill="url(#brainGradient)" 
+          opacity="1"/>
+    
+    <!-- Brain stem -->
+    <ellipse cx="40" cy="65" rx="6" ry="10" 
+             fill="url(#brainGradient)" 
+             opacity="0.8"/>
+  </g>
+</svg>
